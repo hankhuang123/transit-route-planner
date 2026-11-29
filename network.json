@@ -1,0 +1,10 @@
+{
+  "stops": ["Harbor", "Library", "Market", "Museum"],
+  "segments": [
+    {"id": "harbor-library", "from": "Harbor", "to": "Library", "step_free": false, "profile": [[8, 4], [12, 3], [17, 5]]},
+    {"id": "library-museum", "from": "Library", "to": "Museum", "step_free": true, "profile": [[8, 5], [12, 4], [17, 6]]},
+    {"id": "harbor-market", "from": "Harbor", "to": "Market", "step_free": true, "profile": [[8, 7], [12, 6], [17, 8]]},
+    {"id": "market-museum", "from": "Market", "to": "Museum", "step_free": true, "profile": [[8, 5], [12, 5], [17, 7]]},
+    {"id": "harbor-museum", "from": "Harbor", "to": "Museum", "step_free": true, "profile": [[8, 16], [12, 13], [17, 17]]}
+  ]
+}
